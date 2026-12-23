@@ -1,6 +1,0 @@
-طريقة التشغيل
-1) الخادم: افتحي script.google.com، مشروع جديد، الصقي محتوى server/Code.gs، وغيّري رمز المالك masar2027 داخله، ثم Deploy > Web app (Execute as: Me، Access: Anyone).
-2) ضعي الرابط في js/config.js
-3) احذفي الملف js/demo.js
-4) الاستضافة: افتحي app.netlify.com/drop وأنشئي حسابًا، ثم اسحبي مجلد masar كاملًا.
-الطالبات: الرابط الرئيسي. المشرفون: الرابط ثم /dashboard.html
